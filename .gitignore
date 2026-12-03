@@ -1,0 +1,21 @@
+# User-supplied data and generated analysis output
+/data/
+/results/
+/outputs/
+*.mat
+*.csv
+*.tsv
+*.xlsx
+*.fig
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# Local editor and operating-system files
+*.asv
+*.m~
+.vscode/
+.DS_Store
+Thumbs.db
